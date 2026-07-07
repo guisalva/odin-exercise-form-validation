@@ -1,3 +1,62 @@
-p {
-  color: red;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+input {
+  &:focus,
+  &:focus-visible,
+  &:focus-within {
+    outline: none;
+  }
+}
+
+/* GENERAL STYLE */
+
+form {
+  width: 500px;
+  margin: 40px auto 0;
+  padding: 20px 40px;
+
+  display: grid;
+  gap: 40px;
+}
+
+.form-inputs {
+  display: grid;
+  gap: 20px;
+
+  & label {
+    display: grid;
+    gap: 5px;
+  }
+
+  & input {
+    padding: 4px 10px;
+  }
+}
+
+.password-fieldset {
+  display: grid;
+  gap: 10px;
+
+  & > ul {
+    font-size: 14px;
+    color: #202020;
+  }
+}
+
+button[type="submit"] {
+  padding-block: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
 }
