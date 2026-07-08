@@ -10,6 +10,9 @@ ol {
 }
 
 input {
+  border: 1px solid #505050;
+  border-radius: 2px;
+
   &:focus,
   &:focus-visible,
   &:focus-within {
@@ -59,4 +62,12 @@ button[type="submit"] {
   letter-spacing: 2px;
   text-transform: uppercase;
   cursor: pointer;
+}
+
+input:user-valid {
+  border: 1px solid green;
+}
+
+input:user-invalid {
+  border: 1px solid red;
 }

@@ -7,7 +7,7 @@
   </head>
 
   <body>
-    <form novalidate>
+    <form novalidate autocomplete="off">
       <div class="form-inputs">
         <label for="email">
           Email
@@ -15,21 +15,31 @@
             type="email"
             id="email"
             name="email"
+            required
             placeholder="real@email.com"
           />
         </label>
 
         <label for="country">
           Country
-          <input type="text" id="country" name="country" placeholder="Brazil" />
+          <input
+            type="text"
+            id="country"
+            name="country"
+            required
+            minlength="2"
+            placeholder="Brazil"
+          />
         </label>
 
         <label for="postal-code">
           Postal code
           <input
-            type="number"
+            type="text"
             id="postal-code"
             name="postal-code"
+            required
+            pattern="^\d{5}-\d{3}$"
             placeholder="12345-678"
           />
         </label>
