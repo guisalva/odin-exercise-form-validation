@@ -55,6 +55,16 @@ form {
   }
 }
 
+.password-requirements li {
+  &.valid {
+    color: green;
+  }
+
+  &.invalid {
+    color: red;
+  }
+}
+
 button[type="submit"] {
   padding-block: 12px;
   font-size: 18px;
@@ -70,4 +80,8 @@ input:user-valid {
 
 input:user-invalid {
   border: 1px solid red;
+}
+
+.hidden {
+  display: none;
 }

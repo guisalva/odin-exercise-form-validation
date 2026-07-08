@@ -46,21 +46,33 @@
 
         <div class="password-fieldset">
           <label for="password">
-            Senha
+            Password
             <input
               type="password"
               id="password"
               name="password"
+              required
+              minlength="8"
               placeholder="Digit your password"
             />
           </label>
 
-          <ul class="password-requirements">
-            <li>Must have at least 8 characters</li>
-            <li>Must contain at least one uppercase letter (A-Z)</li>
-            <li>Must contain at least one lowercase letter (a-z)</li>
-            <li>Must contain at least one number (0-9)</li>
-            <li>Must contain at least one special character (!@#$%^&*)</li>
+          <ul class="password-requirements hidden">
+            <li data-rule="length">Must have at least 8 characters</li>
+
+            <li data-rule="uppercase">
+              Must contain at least one uppercase letter (A-Z)
+            </li>
+
+            <li data-rule="lowercase">
+              Must contain at least one lowercase letter (a-z)
+            </li>
+
+            <li data-rule="number">Must contain at least one number (0-9)</li>
+
+            <li data-rule="special">
+              Must contain at least one special character (!@#$%^&*)
+            </li>
           </ul>
         </div>
 
@@ -70,6 +82,7 @@
             type="password"
             id="confirm-password"
             name="confirm-password"
+            required
             placeholder="Confirm your password"
           />
         </label>
